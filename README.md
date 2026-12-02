@@ -5,7 +5,7 @@
 ## 安装技能
 
 ```bash
-./scripts/install-skill.sh <skill-name>
+bash scripts/install-skill.sh <skill-name>
 ```
 
 从 GitHub 首次使用：
@@ -13,7 +13,7 @@
 ```bash
 git clone https://github.com/seaseasheep/wy.git
 cd wy
-./scripts/install-skill.sh <skill-name>
+bash scripts/install-skill.sh <skill-name>
 ```
 
 不要提交 API Key、密码、`.env`、个人照片或生成缓存。
